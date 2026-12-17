@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gemini Glass</string>
+    <string name="title_activity_main">Gemini Glass</string>
+    <string name="package_name">com.custom.geminiglass</string>
+    <string name="custom_url_scheme">com.custom.geminiglass</string>
+</resources>
