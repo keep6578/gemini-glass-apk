@@ -1,5 +1,9 @@
-{
-  "appId": "com.custom.geminiglass",
+﻿{
+  "appId": "com.keep6578.geminiglass",
   "appName": "Gemini Glass",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "url": "http://78.154.103.10:17253",
+    "cleartext": true
+  }
 }
